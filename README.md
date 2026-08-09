@@ -1,3 +1,22 @@
+
+# Enterprise RAG Chatbot
+
+## 🚀 Live Demo
+
+[Open Enterprise RAG Chatbot](https://rag-document-chatbot-nnkzjappdzmfbv3msaep9dl.streamlit.app/)
+
+## 📌 Project Description
+
+An AI-powered RAG chatbot that allows users to upload PDF documents and ask questions about their content.
+
+## 🛠️ Technologies Used
+
+- Python
+- Streamlit
+- Google Gemini
+- ChromaDB
+- RAG
+- PDF Processing
 # Enterprise RAG Chatbot
 
 An AI-powered PDF Question Answering chatbot built using Streamlit, Google Gemini, and ChromaDB.
